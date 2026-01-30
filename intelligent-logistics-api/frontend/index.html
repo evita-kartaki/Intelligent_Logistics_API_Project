@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Intelligent Logistics Console</title>
+    <style>
+        body { font-family: Arial; max-width: 900px; margin: auto; padding: 1rem; background: #f7f7f7; }
+        h1 { text-align: center; }
+        h1, h2 {
+            color: #d46a87;
+        }
+        section { background: #fff; padding: 1rem; margin: 1rem 0; border-radius: 8px; box-shadow: 0 0 4px rgba(0,0,0,.1); }
+        pre { background: #757575; color: #f7f7f7; padding: 0.5rem; border-radius: 4px; }
+    </style>
+</head>
+<body>
+<h1>Intelligent Logistics API Console</h1>
+
+<section>
+    <h2>Create Order</h2>
+    <label>Customer Name: <input id="customerName" value="Evita"></label>
+    <label>Weight: <input id="weight" type="number" value="10"></label>
+    <label>Destination: <input id="destination" value="Heraklion"></label>
+    <label>Shipping Type:
+        <select id="shippingType">
+            <option value="STANDARD">STANDARD</option>
+            <option value="EXPRESS" selected>EXPRESS</option>
+            <option value="FREE">FREE</option>
+        </select>
+    </label>
+    <button onclick="createOrder()">Send Order</button>
+    <pre id="orderResult"></pre>
+</section>
+
+<section>
+    <h2>Initialize Fleet</h2>
+    <button onclick="initVehicles()">Init Vehicles</button>
+    <pre id="vehiclesResult"></pre>
+</section>
+
+<section>
+    <h2>Analytics</h2>
+    <button onclick="loadAnalytics()">Load Analytics</button>
+    <pre id="analyticsResult"></pre>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
